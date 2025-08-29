@@ -1,8 +1,10 @@
+import { useNavigate } from "react-router-dom";
 import "./searchItem.css";
 
-const SearchItem = ({img,title,price,rating}) => {
+const SearchItem = ({id,img,title,price,rating}) => {
+  let navigate=useNavigate();
   return (
-    <div className="searchItem">
+    <div onClick={()=>{navigate(`/hotels/${id}`)}} className="searchItem" style={{cursor:"pointer"}}>
       <img
         src={img}
         alt=""

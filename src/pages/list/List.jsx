@@ -103,12 +103,12 @@ const List = () => {
                 </div>
               </div>
             </div>
-            <button>Search</button>
+            <button onClick={()=>{dataCalling()}}>Search</button>
           </div>
           <div className="listResult">
             {
               hotelsData.map((el)=>
-                <SearchItem img={el.thumbnail} price={el.price} title={el.name} rating={el.rating}/>
+                  <SearchItem id={el.id} img={el.thumbnail} price={el.price} title={el.name} rating={el.rating}/>
               )
             }
           </div>
